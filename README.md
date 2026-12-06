@@ -1,4 +1,5 @@
 # Flaway
+Designed in 2021 for a high school python programming assignment 
 Flaway is a Custom kernel setup configuration menu that is coded in python that automated some default setup configrations in order to have as least amount of downtime as possible.
 
 What operating systems is this used for?   
